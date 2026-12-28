@@ -1,0 +1,11 @@
+{
+  "name": "focusquest",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm i @capacitor/core @capacitor/android && npm i -D @capacitor/cli @capacitor/assets && npx cap add android && npx capacitor-assets generate --android && npx cap sync",
+    "sync": "npx cap sync android",
+    "open": "npx cap open android",
+    "apk": "cd android && ./gradlew assembleDebug"
+  }
+}
